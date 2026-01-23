@@ -30,6 +30,10 @@ def generate_frames():
         )
 
 # ---------------- ROUTES ----------------
+@app.route("/health")
+def health():
+    return {"status": "ok"}
+
 @app.route("/")
 def home():
     return "🔥 Face Emotion Recognition API (Production Ready)"

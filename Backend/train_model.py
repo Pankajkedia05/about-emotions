@@ -8,8 +8,11 @@ IMG_SIZE = 48
 BATCH_SIZE = 64
 EPOCHS = 20
 
-train_dir = "train"
-val_dir = "validation"
+# ✅ CORRECT PATHS
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+train_dir = os.path.join(BASE_DIR, "train")
+val_dir = os.path.join(BASE_DIR, "validation")
+model_dir = os.path.join(BASE_DIR, "model")
 
 datagen = ImageDataGenerator(rescale=1./255)
 
@@ -51,9 +54,15 @@ model.compile(
     metrics=['accuracy']
 )
 
-model.fit(train_data, validation_data=val_data, epochs=EPOCHS)
-os.makedirs("model", exist_ok=True)
+model.fit(
+    train_data,
+    validation_data=val_data,
+    epochs=EPOCHS
+)
 
-model.save("model/emotion_model.keras")
-print("✅ Model saved successfully")
+# ✅ SAVE MODEL CORRECTLY
+os.makedirs(model_dir, exist_ok=True)
+model_path = os.path.join(model_dir, "emotion_model.keras")
+model.save(model_path)
 
+print(f"✅ Model saved successfully at: {model_path}")

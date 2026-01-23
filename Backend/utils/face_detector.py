@@ -5,7 +5,8 @@ from tensorflow.keras.models import load_model
 from analytics.emotion_store import log_emotion
 
 # ---------------- LOAD MODEL ----------------
-model = load_model("model/emotion_model.keras")
+model = load_model("Backend/model/emotion_model.keras")
+
 
 # ---------------- LABELS ----------------
 emotion_labels = [
