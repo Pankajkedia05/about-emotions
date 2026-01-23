@@ -1,0 +1,6 @@
+flask
+flask-cors
+numpy
+opencv-python
+tensorflow==2.13.0
+pillow
