@@ -27,6 +27,8 @@ A real-time **Face Emotion Recognition system** built using **Deep Learning, Com
 - **NumPy**
 - **CNN (Convolutional Neural Network)**
 
+<img width="1920" height="1080" alt="Screenshot (437)" src="https://github.com/user-attachments/assets/f0f03f6f-cbc5-4d71-bf14-2b92c00903e5" />
+
 ---
 
 ## 🏗️ Project Architecture
