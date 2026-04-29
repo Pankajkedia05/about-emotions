@@ -1,11 +1,13 @@
 import cv2
 import numpy as np
 import time
+import os
 from tensorflow.keras.models import load_model
 from analytics.emotion_store import log_emotion
 
 # ---------------- LOAD MODEL ----------------
-model = load_model("Backend/model/emotion_model.keras")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+model = load_model(os.path.join(BASE_DIR, "..", "model", "emotion_model.keras"))
 
 
 # ---------------- LABELS ----------------
